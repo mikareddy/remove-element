@@ -1,11 +1,7 @@
 # remove-element
 class Solution(object):
     def removeElement(self, nums, val):
-        """
-        :type nums: List[int]
-        :type val: int
-        :rtype: int
-        """
+      
         k = 0  # pointer for the position to place the next non-val element
 
         for num in nums:
